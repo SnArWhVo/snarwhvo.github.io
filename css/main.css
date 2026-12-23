@@ -42,6 +42,10 @@
   /*  ===== LAYOUT =====  */
   --wrap: 1440px;
   --margin: 4%;
+
+  /*  ===== MISC =====  */
+  --spotx: -999px;
+  --spoty: -999px;
 }
 :root[data-theme="light"] {}
 
@@ -52,6 +56,7 @@
 }
 
 html, body {
+  position: relative;
   background-color: var(--bg) !important;
   color: var(--text);
   font-family: ModeSeven, monospace;
@@ -94,7 +99,7 @@ h2 {
 
 @media (max-width: 900px) {
   h1 {
-    font-size: 2rem;
+    font-size: 4rem;
   }
 
   h3 {
@@ -188,6 +193,14 @@ h2 {
 
 
 @media (max-width: 900px) {
+  .nav {
+    justify-content: space-between;
+    max-width: inherit;
+  }
+  .nav img {
+    position: relative;
+  }
+
   .nav-toggle {
     display: flex;
   }
