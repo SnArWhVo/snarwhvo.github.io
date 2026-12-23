@@ -19,16 +19,16 @@
   --text-hover: #7f898c;
 
   /*  ===== COLOR =====  */
-  --orange: #F98410;
-  --orange-glow1: rgb(194 99 5 / 0.5) 0 0 4px;
-  --orange-glow2: rgba(194 99 5 / 0.25) 0 0 10px;
-  --orange-glow3: rgba(194 99 5 / 0.25) 0 0 20px;
-  --orange-glow4: rgba(194 99 5 / 0.25) 0 0 50px;
-  --red: #ba0b0b;
-  --red-glow1: rgb(143 0 0 / 0.5) 0 0 4px;
-  --red-glow2: rgb(143 0 0 / 0.25) 0 0 10px;
-  --red-glow3: rgb(143 0 0 / 0.25) 0 0 20px;
-  --red-glow4: rgb(143 0 0 / 0.25) 0 0 50px;
+  --orange: #ec8b28;
+  --orange-glow1: rgb(156 78 5 / 0.5) 0 0 4px;
+  --orange-glow2: rgba(156 78 5 / 0.25) 0 0 10px;
+  --orange-glow3: rgba(156 78 5 / 0.25) 0 0 20px;
+  --orange-glow4: rgba(156 78 5 / 0.25) 0 0 50px;
+  --red: #b62929;
+  --red-glow1: rgb(106 0 0 / 0.5) 0 0 4px;
+  --red-glow2: rgb(106 0 0 / 0.25) 0 0 10px;
+  --red-glow3: rgb(106 0 0 / 0.25) 0 0 20px;
+  --red-glow4: rgb(106 0 0 / 0.25) 0 0 50px;
   --blue: #CEEEEE;
   --blue-rgb: 206 238 238;
   --blue-glow1: rgb(102 185 183 / 0.5) 0 0 4px;
@@ -99,7 +99,7 @@ h2 {
 
 @media (max-width: 900px) {
   h1 {
-    font-size: 4rem;
+    font-size: 2rem;
   }
 
   h3 {

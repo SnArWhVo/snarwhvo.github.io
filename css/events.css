@@ -26,10 +26,11 @@
   display: block;
   width: 100%;
   height: auto;
+  aspect-ratio: var(--ratio, 1.5);
   border-radius: 5px;
   cursor: pointer;
-}
-.gallery-item img::after {
+  }
+/*.gallery-item img::after {
   content: "";
   position: absolute;
   width: 100%;
@@ -38,7 +39,7 @@
 }
 .gallery-item img::after:hover {
   background-color: #7f898c;
-}
+}*/
 
 @media (max-width: 900px) {
   #events-gallery {

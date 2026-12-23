@@ -1,0 +1,54 @@
+/* ==========================================================================
+   Portraits
+   ========================================================================== */
+.Portraits {
+  height: 100%;
+  padding-left: 2%;
+  padding-right: 2%;
+  margin-bottom: 2%;
+  margin-top: 70px;
+}
+
+#portraits-gallery {
+  display: inline-block;
+  position: relative;
+
+  line-height: 0;
+  column-count: 4;
+  column-gap: 10px;
+}
+
+.gallery-item {
+  margin-bottom: 10px;
+}
+
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: var(--ratio, 1.5);
+  border-radius: 5px;
+  cursor: pointer;
+}
+/*.gallery-item img::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s ease;
+}
+.gallery-item img::after:hover {
+  background-color: #7f898c;
+}*/
+
+@media (max-width: 900px) {
+  #events-gallery {
+    column-count: 3;
+  }
+}
+
+@media (max-width: 600px) {
+  #events-gallery {
+    column-count: 2;
+  }
+}

@@ -30,22 +30,3 @@ fetch("events-gallery.json")
   .catch(function (error) {
     console.log("Gallery failed to load:", error);
   });
-
-// -----------------------------------------------------------------------------------//
-
-document.querySelectorAll('.gallery-item img').forEach(img => {
-  img.onload = () => {
-    if (img.naturalWidth > img.naturalHeight * 1.2) {
-      img.parentElement.classList.add('landscape');
-    } else if (img.naturalHeight > img.naturalWidth * 1.2) {
-      img.parentElement.classList.add('portrait');
-    }
-  };
-});
-
-// -----------------------------------------------------------------------------------//
-
-addEventListener("pointermove", e => {
-  document.documentElement.style.setProperty("--spotx", e.clientX + "px");
-  document.documentElement.style.setProperty("--spoty", e.clientY + "px");
-});
