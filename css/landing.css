@@ -94,6 +94,10 @@
   text-shadow: var(--text) 0 0 2px;
   gap: 10px;
 }
+.hero-description p:nth-child(3) {
+  display: none;
+  color: var(--red);
+}
 
 @media (max-width: 900px) {
   #hero-border {
@@ -105,6 +109,12 @@
   .hero-content {
     left: calc(563 / 1440 * 100%);
     top:  calc(570 / 802  * 100%);
+  }
+  .hero-description p:nth-child(2) {
+    display: none;
+  }
+  .hero-description p:nth-child(3) {
+    display: flex;
   }
 }
 
