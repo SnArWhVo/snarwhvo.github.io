@@ -97,6 +97,7 @@
 .hero-description p:nth-child(3) {
   display: none;
   color: var(--red);
+  text-shadow: none;
 }
 
 @media (max-width: 900px) {
