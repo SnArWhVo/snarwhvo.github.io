@@ -80,7 +80,7 @@
               <div class="core-border"></div>
             </div>
 
-            <p id="gviewport-text">TEST</p>
+            <p>PlaceHolder</p>
             <div class="screen">
               <img src="img/gear_outline.webp" alt="Gear Outline">
             </div>
@@ -109,58 +109,42 @@
 
     <section class="featured">
       <div class="site-wrap">
-        <h1>Featured</h1>
         <div class="fpanel">
           <div class="fcbar">
-            <p>SYS.DIAG//ASSET_DATABASE_V4.2</p>
+            <p>FEATURED_DATABASE_V4.2</p>
             <p>[ - x</p>
           </div>
 
           <div class="fp-inframe">
-            <div class="fsub">
-              <div class="l-fsub">
-                <p>[05/05 ITEMS LOADED]</p>
-                <div class="fsub-box">
-                  <div class="fsub-bars"></div>
-                  <div class="fsub-bars"></div>
-                  <div class="fsub-bars"></div>
-                  <div class="fsub-bars"></div>
-                  <div class="fsub-bars"></div>
-                </div>
-              </div>
-              <div class="r-fsub">
-                <p>LOC: 08°29'00"N 124°39'00"E</p>
-                <p>SYS_VOLT: 12.4V | FREQ: 433.92MHz</p>
-              </div>
-            </div>
             <div class="fmw-gallery">
               <div class="fg-items">
-                <div class="fg-items-img"></div>
-                <p>// ASSET_PORTFOLIO: 01</p>
+                <div class="fg-items-img" data-fitem="FEATURED_DATABASE_V4.2 // ASSET_PORTFOLIO: 01"></div>
               </div>
               <div class="fg-items">
-                <div class="fg-items-img"></div>
-                <p>// ASSET_PORTFOLIO: 02</p>
+                <div class="fg-items-img" data-fitem="FEATURED_DATABASE_V4.2 // ASSET_PORTFOLIO: 02"></div>
               </div>
               <div class="fg-items">
-                <div class="fg-items-img"></div>
-                <p>// ASSET_PORTFOLIO: 03</p>
+                <div class="fg-items-img" data-fitem="FEATURED_DATABASE_V4.2 // ASSET_PORTFOLIO: 03"></div>
               </div>
               <div class="fg-items">
-                <div class="fg-items-img"></div>
-                <p>// ASSET_PORTFOLIO: 04</p>
+                <div class="fg-items-img" data-fitem="FEATURED_DATABASE_V4.2 // ASSET_PORTFOLIO: 04"></div>
               </div>
               <div class="fg-items">
-                <div class="fg-items-img"></div>
-                <p>// ASSET_PORTFOLIO: 05</p>
+                <div class="fg-items-img" data-fitem="FEATURED_DATABASE_V4.2 // ASSET_PORTFOLIO: 05"></div>
               </div>
-              <div class="fg-skeleton">
-                <div class="fg-skeleton-img"></div>
-                <div class="fg-skeleton-text"></div>
+            </div>
+
+            <div class="preview-panel">
+              <img id="fpreview" src="img/spdm_pxl.png" alt="Featured Preview">
+              <div class="fpreview-design">
+
               </div>
             </div>
           </div>
         </div>
+
+
+
       </div>
     </section>
 
@@ -189,32 +173,12 @@
     </section>
   </main>
 
-  <div id="lightbox">
-    <img id="lightbox-img" src="" alt="Expanded View">
-  </div>
-
   <script src="js/nav.js"></script>
   <script src="js/gear-viewport.js"></script>
-  <script src="js/lightbox.js"></script>
+  <script src="js/featured-panel.js"></script>
 </body>
 
-<footer>
-  <div class="footer-wrap">
-    <div>
-      <a class="facebook" href="https://www.facebook.com/JPVillarealSA">
-        <i class="fa-brands fa-square-facebook" style="font-size: 36px"></i>
-        <p>Patrick Villareal</p>
-      </a>
-      <a class="instagram" href="http://instagram.com/jpvreal">
-        <i class="fa-brands fa-instagram" style="font-size: 36px"></i>
-        <p>@jpvreal</p>
-      </a>
-      <a class="discord" href="https://discord.com/users/274532337533059072">
-        <i class="fa-brands fa-discord" style="font-size: 36px"></i>
-        <p>snparc</p>
-      </a>
-    </div>
-    <p>Theme Inspired By Spiderman: Brand New Day</p>
-  </div>
+<footer id="footer">
+  <script src="js/fetch-footer.js"></script>
 </footer>
 </html>
